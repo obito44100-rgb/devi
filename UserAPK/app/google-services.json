@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "651540873720",
+    "firebase_url": "https://devil-bro-default-rtdb.firebaseio.com",
+    "project_id": "devil-bro",
+    "storage_bucket": "devil-bro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:651540873720:android:ed1d25775670c16414960d",
+        "android_client_info": {
+          "package_name": "com.devil"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5t_w9-04dbPCJDO7vrrD8UkU9ys6vT1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

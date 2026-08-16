@@ -1,0 +1,2 @@
+rootProject.name = "UserAPK"
+include ':app'
